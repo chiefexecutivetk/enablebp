@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Enable Business Partners LLC</title>
+  <meta name="description" content="Enable Business Partners LLC helps regulated and energy-sector organizations accelerate transformation through technology strategy, risk, cybersecurity, and compliance excellence." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --bg:#0e1117;        /* deep slate */
+      --card:#141823;      /* card surface */
+      --text:#e6e8ee;      /* primary text */
+      --muted:#aab1c3;     /* muted text */
+      --brand:#38bdf8;     /* cyan accent */
+      --brand-2:#06b6d4;   /* teal accent */
+      --accent:#94f1ff;    /* soft accent */
+      --success:#10b981;   /* green */
+      --danger:#ef4444;    /* red */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;line-height:1.6}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{opacity:.9}
+    img{max-width:100%;height:auto}
+    /* Layout */
+    .container{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+    header{
+      position:sticky;top:0;z-index:50;background:rgba(20,24,35,.8);
+      backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid #1f2432
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:.75rem 0}
+    .logo{display:flex;align-items:center;gap:.6rem;font-weight:700;letter-spacing:.2px}
+    .logo-mark{
+      width:36px;height:36px;border-radius:10px;
+      background:linear-gradient(135deg,var(--brand),var(--brand-2));
+      display:grid;place-items:center;color:#001018;font-weight:800
+    }
+    .nav-links{display:flex;gap:1rem;flex-wrap:wrap}
+    .nav-links a{padding:.5rem .75rem;border-radius:8px}
+    .nav-links a:hover{background:#1a2030}
+    .cta-btn{
+      background:linear-gradient(135deg,var(--brand),var(--brand-2));
+      color:#001018;border:none;border-radius:10px;padding:.6rem 1rem;font-weight:700;cursor:pointer
+    }
+    .cta-btn:hover{filter:brightness(1.05)}
+    /* Hero */
+    .hero{
+      padding:4rem 0 3rem;background:
+      radial-gradient(1200px 600px at 10% -10%, rgba(56,189,248,.15), transparent 60%),
+      radial-gradient(900px 500px at 90% -20%, rgba(6,182,212,.18), transparent 55%)
+    }
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem}
+    @media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+    .hero h1{font-size:2.4rem;line-height:1.2;margin:0 0 .75rem}
+    .hero p{color:var(--muted);font-size:1.05rem;margin:0 0 1.25rem}
+    .badge{
+      display:inline-flex;align-items:center;gap:.5rem;
+      background:#101522;border:1px solid #1f2432;color:var(--accent);
+      padding:.35rem .6rem;border-radius:999px;font-weight:600;margin-bottom:1rem
+    }
+    .card{background:var(--card);border:1px solid #1f2432;border-radius:16px;padding:1rem}
+    .chip{display:inline-block;background:#192133;border:1px solid #263046;color:#cde8ff;padding:.3rem .6rem;border-radius:999px;font-size:.85rem;margin:.25rem .25rem 0 0}
+    /* Sections */
+    section{padding:3rem 0}
+    h2{font-size:1.8rem;margin:0 0 .75rem}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    @media (max-width:900px){.grid-3{grid-template-columns:1fr}}
+    .tile{background:var(--card);border:1px solid #1f2432;border-radius:16px;padding:1rem}
+    .tile h3{margin:.25rem 0 .5rem;font-size:1.2rem}
+    .muted{color:var(--muted)}
+    /* Testimonials */
+    .quote{font-style:italic;color:#dfe6f7}
+    /* Contact */
+    form{display:grid;gap:.75rem}
+    input,textarea{width:100%;padding:.65rem;border-radius:10px;border:1px solid #283045;background:#0f1421;color:var(--text)}
+    input::placeholder,textarea::placeholder{color:#7c879d}
+    textarea{min-height:120px}
+    .note{font-size:.9rem;color:var(--muted)}
+    .alert{display:none;margin-top:.75rem;padding:.6rem;border-radius:10px}
+    .alert.success{background:#062817;color:#b8f3d5;border:1px solid #0b5c34}
+    .alert.error{background:#2a0e10;color:#ffc6c6;border:1px solid #6e1f25}
+    /* Footer */
+    footer{padding:2rem 0;border-top:1px solid #1f2432;color:#93a4c4}
+    .footer-grid{display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center}
+    @media (max-width:700px){.footer-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header aria-label="Main navigation">
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-mark" aria-hidden="true">EB</div>
+        <span>Enable Business Partners LLC</span>
+      </div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#industries">Industries</a>
+        <a href="#approach">Approach</a>
+        <a href="#contact">Contact</a>
+        <button class="cta-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get in touch</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge" aria-label="Company tagline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17l-5 2 2-5 9-9 3 3-9 9zM21 7l-3-3 1.586-1.586a2 2 0 112.828 2.828L21 7z"/></svg>
+          Enabling transformation with discipline
+        </div>
+        <h1>Technology strategy, risk, and cyber leadership—built for regulated & energy‑sector businesses.</h1>
+        <p>Enable Business Partners LLC helps organizations modernize, secure, and scale. We connect innovation with execution—aligning architecture, data, and operations to deliver measurable business impact.</p>
+        <div>
+          <span class="chip">Digital Transformation</span>
+          <span class="chip">Enterprise Architecture</span>
+          <span class="chip">Risk & Compliance</span>
+          <span class="chip">Cybersecurity</span>
+          <span class="chip">AI & Analytics</span>
+        </div>
+      </div>
+      <div class="card" aria-label="Key outcomes">
+        <h3 style="margin-top:0">Outcomes we deliver</h3>
+        <ul class="muted" style="margin:0;padding-left:1rem">
+          <li>Modernized legacy systems with cloud‑ready platforms</li>
+          <li>Defense‑in‑depth cyber programs and governance</li>
+          <li>Operational resilience, compliance, and audit readiness</li>
+          <li>Data platforms enabling real‑time decisions</li>
+          <li>Cross‑functional execution across business & IT</li>
+        </ul>
+        <button class="cta-btn" style="margin-top:1rem;width:100%" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Start a conversation</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <h2>About Enable Business Partners</h2>
+      <p class="muted">We are a boutique advisory and delivery partner focused on high‑stakes transformation. Our team blends executive technology leadership with deep risk, cyber, and compliance expertise—helping energy and regulated‑industry clients move faster, safer, and smarter.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <h2>Services</h2>
+      <div class="grid-3">
+        <div class="tile">
+          <h3>Technology & Innovation Strategy</h3>
+          <p class="muted">Roadmaps that align architecture, platforms, and data to business growth—balancing innovation with reliability.</p>
+        </div>
+        <div class="tile">
+          <h3>Cybersecurity & Risk</h3>
+          <p class="muted">Threat modeling, control frameworks, and incident readiness. Governance designed for real‑world operations.</p>
+        </div>
+        <div class="tile">
+          <h3>Compliance & Resilience</h3>
+          <p class="muted">Regulatory alignment, audit support, and continuity planning that embed trust across the enterprise.</p>
+        </div>
+        <div class="tile">
+          <h3>Legacy Modernization</h3>
+          <p class="muted">Cloud‑ready migration, API integration, and platform reliability to scale safely and sustainably.</p>
+        </div>
+        <div class="tile">
+          <h3>Data & AI</h3>
+          <p class="muted">Analytics platforms, MLOps, and responsible AI adoption to unlock insights and automate workflows.</p>
+        </div>
+        <div class="tile">
+          <h3>Program Delivery</h3>
+          <p class="muted">Cross‑functional leadership, PMO enablement, and outcome‑based execution across business and IT.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section id="industries">
+    <div class="container">
+      <h2>Industries</h2>
+      <div class="grid-3">
+        <div class="tile">
+          <h3>Energy & Utilities</h3>
+          <p class="muted">OT/IT convergence, grid modernization, and compliance across complex, safety‑critical environments.</p>
+        </div>
+        <div class="tile">
+          <h3>Financial Services</h3>
+          <p class="muted">Secure, scalable platforms for regulated banking and payments with uncompromising governance.</p>
+        </div>
+        <div class="tile">
+          <h3>Industrial & Manufacturing</h3>
+          <p class="muted">Automation, data visibility, and resilient operations from plant floor to enterprise.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section id="approach">
+    <div class="container">
+      <h2>Our Approach</h2>
+      <div class="grid-3">
+        <div class="tile">
+          <h3>Listen & Align</h3>
+          <p class="muted">Start with outcomes. Define value, risk, and constraints—then build a roadmap everyone owns.</p>
+        </div>
+        <div class="tile">
+          <h3>Architect & Secure</h3>
+          <p class="muted">Design for reliability and security first. Layer in automation and data for speed and insight.</p>
+        </div>
+        <div class="tile">
+          <h3>Deliver & Measure</h3>
+          <p class="muted">Iterate with discipline. Track business impact, reduce risk, and scale what works.</p>
+        </div>
+      </div>
+      <blockquote class="quote">“Innovation without governance invites risk; governance without innovation erodes value. We enable both.”</blockquote>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <p class="muted">Let’s discuss your goals. We’re flexible—remote or hybrid—and willing to travel to be on‑site when it matters.</p>
+      <div class="grid-3">
+        <div class="tile" style="grid-column:1 / -1">
+          <form id="contactForm" aria-label="Contact form">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
+              <div>
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your full name" required />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+            <div>
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" placeholder="Organization" />
+            </div>
+            <div>
+              <label for="message">How can we help?</label>
+              <textarea id="message" name="message" placeholder="Tell us about your objectives, timelines, and constraints." required></textarea>
+            </div>
+            <button class="cta-btn" type="submit">Send message</button>
+            <div id="success" class="alert success" role="alert">Thanks! We’ll be in touch shortly.</div>
+            <div id="error" class="alert error" role="alert">Something went wrong. Please try again.</div>
+            <p class="note">Prefer email? Reach us at <a href="mailto:info@enablebp.com">info@enablebp.com</a> (placeholder).</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        © <span id="year"></span> Enable Business Partners LLC. All rights reserved.
+      </div>
+      <div>
+        <a href="#privacy" aria-label="Privacy policy">Privacy</a> •
+        <a href="#terms" aria-label="Terms of service">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Basic form handler (demo). Replace with your backend or an email service.
+    const form = document.getElementById('contactForm');
+    const ok = document.getElementById('success');
+    const err = document.getElementById('error');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      ok.style.display = 'none'; err.style.display = 'none';
+      try {
+        // Demo: simulate API latency
+        await new Promise(r => setTimeout(r, 800));
+        // TODO: integrate with a real endpoint (Formspree, Netlify Forms, SendGrid, etc.)
+        ok.style.display = 'block';
+        form.reset();
+      } catch (ex) {
+        err.style.display = 'block';
+      }
+    });
+  </script>
+</body>
+</html>
